@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>PeerJS Chat Room</title>
+
+    <!-- PeerJS knihovna -->
+    <script src="https://unpkg.com/peerjs@1.5.2/dist/peerjs.min.js"></script>
+
+    <link rel="stylesheet" href="default.css">
+</head>
+<body>
+
+<h1>PeerJS Chat Room</h1>
+
+<div id="info">
+    <p><strong>Moje ID:</strong> <span id="my-id">generuji...</span></p>
+    <input type="text" id="room-id" placeholder="ID místnosti">
+    <button id="join-btn">Připojit se</button>
+</div>
+
+<div id="chat">
+    <div id="messages"></div>
+
+    <input type="text" id="message-input" placeholder="Napiš zprávu...">
+    <button id="send-btn">Odeslat</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
